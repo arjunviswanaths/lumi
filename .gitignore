@@ -1,0 +1,11 @@
+node_modules
+dist
+.output
+.vinxi
+.nitro
+.tanstack
+.wrangler
+*.log
+.DS_Store
+.grok
+screenshots
